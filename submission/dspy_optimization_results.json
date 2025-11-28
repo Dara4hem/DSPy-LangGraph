@@ -1,0 +1,11 @@
+{
+  "module": "NLToSQLModule",
+  "baseline_executability": 1.0,
+  "optimized_executability": 1.0,
+  "improvement": 0.0,
+  "train_examples": 5,
+  "eval_examples": 2,
+  "backend": "qwen_unsloth",
+  "optimizer": "BootstrapFewShot",
+  "metric": "SQL executability"
+}

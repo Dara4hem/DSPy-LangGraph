@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Helper/meta markdown files (not part of submission)
+/DO_THIS_NOW.md
+/FINAL_CHECKLIST.md
+/FINAL_3_STEPS.md
+/RUN_BEFORE_SUBMISSION.md
+/START_HERE.md
+/EXECUTE_NOW.md
+/REMAINING_WORK.md
+/SUBMISSION_COMPLETE.md
+/SUBMISSION_READY.md
+/TASK_COMPLETE.md
+/BACKEND_GUIDE.md
+/IMPLEMENTATION_SUMMARY.md
+/LLM_BACKEND_CHANGELOG.md
+/PROJECT_SUMMARY.md
+/QUICKSTART.md
+/SETUP_GUIDE.md
+/EXPECTED_ANSWERS.md
+
+# Root-level files (we're submitting only the submission/ folder)
+/agent/
+/data/
+/docs/
+/test_setup.py
+/verify_backend_setup.py
+/run_agent_hybrid.py
+/README.md
+/COMPLETION_REPORT.md
+/requirements.txt
+/sample_questions_hybrid_eval.jsonl
+
+# Assignment PDF (optional, can include or exclude)
+# /AI_Assignment_DSPy.pdf

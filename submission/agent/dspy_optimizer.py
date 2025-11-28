@@ -259,7 +259,8 @@ if __name__ == "__main__":
     from agent.llm_provider import get_llm_for_agent, print_llm_info
     
     print("\nSetting up local LLM...")
-    lm = get_llm_for_agent()
+    # Force reload to ensure we use the correct backend from environment
+    lm = get_llm_for_agent(force_reload=True)
     
     # Print config for transparency
     print_llm_info()

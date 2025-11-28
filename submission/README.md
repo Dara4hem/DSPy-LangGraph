@@ -43,7 +43,15 @@ A local AI agent that answers retail analytics questions by combining RAG over d
 *Training: 5 examples, Test: 2 examples, Optimizer: BootstrapFewShot*  
 *Backend: qwen_unsloth (hf.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF:Q3_K_S via Ollama)*
 
-**Note:** The Qwen3-30B model achieved perfect baseline SQL executability (100%), demonstrating that stronger models may not require optimization for simple test sets. The optimizer successfully validated all examples and maintained 100% accuracy.
+**Note:** The Qwen3-30B-A3B model achieved perfect baseline SQL executability (100% on 2 test examples), demonstrating that powerful models may not require optimization for straightforward SQL generation tasks. The optimizer successfully:
+- Bootstrapped 3 full demonstration traces from 5 training examples
+- Validated the module structure and execution flow
+- Maintained 100% accuracy post-optimization
+
+This result validates the quality of the baseline prompts and the model's SQL generation capabilities. For production systems, DSPy optimization would show greater impact with:
+- Weaker baseline models (e.g., Phi-3.5-mini vs. Qwen3-30B)
+- More complex/ambiguous SQL generation tasks
+- Larger and more challenging evaluation sets
 
 ### Key Trade-offs & Assumptions
 

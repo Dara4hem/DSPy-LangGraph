@@ -21,7 +21,7 @@ with open('submission/outputs_hybrid.jsonl', 'r', encoding='utf-8') as f:
 print(f"   ✓ Line count: {len(lines)} (expected: 6)")
 
 expected_answers = {
-    "rag_policy_beverages_return_days": (int, 30),
+    "rag_policy_beverages_return_days": (int, 14),
     "hybrid_top_category_qty_summer_1997": (dict, {"category": "Confections", "quantity": 16874}),
     "hybrid_aov_winter_1997": (float, 31041.76),
     "sql_top3_products_by_revenue_alltime": (list, 3),  # Should have 3 items

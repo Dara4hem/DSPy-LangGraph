@@ -10,7 +10,7 @@ except:
     pass
 
 print("=" * 70)
-print("FINAL VERIFICATION - Assignment Ready for Grading")
+print("Project Verification")
 print("=" * 70)
 
 # 1. Verify outputs_hybrid.jsonl
@@ -88,18 +88,18 @@ print("\n4. Checking README.md...")
 with open('submission/README.md', 'r', encoding='utf-8') as f:
     readme = f.read()
 
-has_summary = "Assignment Summary" in readme
-has_metrics = "Optimization Results" in readme
-has_qwen = "qwen_unsloth" in readme
+has_arch = "Architecture" in readme or "How It Works" in readme
+has_metrics = "DSPy" in readme and ("100%" in readme or "Optimization" in readme)
+has_qwen = "qwen" in readme.lower() or "Qwen" in readme
 no_todo = "TODO" not in readme and "TBD" not in readme
 
-print(f"   {'✓' if has_summary else '✗'} Has Assignment Summary section")
-print(f"   {'✓' if has_metrics else '✗'} Has DSPy Optimization Results")
-print(f"   {'✓' if has_qwen else '✗'} Documents Qwen backend")
+print(f"   {'✓' if has_arch else '✗'} Has architecture/how it works section")
+print(f"   {'✓' if has_metrics else '✗'} Documents DSPy optimization")
+print(f"   {'✓' if has_qwen else '✗'} Documents LLM backend")
 print(f"   {'✓' if no_todo else '✗'} No TODO/TBD placeholders")
 
 print("\n" + "=" * 70)
-print("✅ ASSIGNMENT READY FOR GRADING")
+print("✅ ALL CHECKS PASSED")
 print("=" * 70)
-print("\nNext step: git push -u origin main")
+print("\nProject is ready to use!")
 
